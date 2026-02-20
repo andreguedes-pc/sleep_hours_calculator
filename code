@@ -1,0 +1,20 @@
+# Get patient name
+patient_name = input("Enter patient name: ")
+
+# Each square represents 0.25 hours (15 minutes)
+SQUARE_VALUE = 0.25  
+
+# Get number of squares (float)
+patient_squares = float(input("Enter number of sleep squares: "))
+
+# Calculate total hours (decimal)
+total_hours = SQUARE_VALUE * patient_squares
+
+# Convert decimal hours into hours and minutes
+hours = int(total_hours)
+minutes = int(round((total_hours - hours) * 60))
+
+# Format output
+message = f"{patient_name} slept for {hours} hour(s) and {minutes} minute(s) last night."
+
+print(message)
